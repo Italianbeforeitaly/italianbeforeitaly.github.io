@@ -171,6 +171,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 .row .p{font-size:26px}
 .btn{white-space:normal}
 }
+
+.gifts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:36px}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.gcard.hi{border:2px solid var(--red)}
+.gcard h3{font-size:19px}.gcard p{color:var(--mute);font-size:15px}
+.gcard .gp{font:800 32px Archivo,sans-serif;margin-top:auto}
+.gcard.hi .gp{color:var(--red)}
+.gcard .tag{margin:6px 0 0;display:table}
+.gcard .btn{justify-content:center;width:100%}
+.gnote{font-size:14.5px;color:var(--mute);margin-top:22px;max-width:80ch}
+.ghero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:760px){.ghero{grid-template-columns:1fr}}
 </style>
 <!-- MailerLite Universal -->
 <script>
@@ -199,6 +211,7 @@ ml('account', '2846687');
 <a href="#lessons">Lessons</a>
 <a href="#reviews">Reviews</a>
 <a href="#prices">Prices</a>
+<a href="#gifts">Gift cards</a>
 <a href="#faq">FAQ</a>
 <a href="#guide">Free guide</a>
 <a class="navbook" href="#contact">Book a free call</a>
@@ -342,6 +355,21 @@ ml('account', '2846687');
 <div class="row hi"><div><div class="n">Trip Prep <span class="tag">New</span></div><div class="d">6 one-hour lessons over 3 to 4 weeks, built around your itinerary: cafés, restaurants, trains, hotels and small talk. Includes a personal phrase sheet for your trip and message support until you leave.</div></div><div class="p">$230</div></div>
 </div>
 </div>
+</div>
+</section>
+
+<section class="band soft" id="gifts">
+<div class="wrap">
+<h2>Give the gift of Italian</h2>
+<p class="lead" style="margin-top:14px">Lessons make a lovely present for someone planning a trip, reconnecting with Italian family, or finally starting the language. You get a printable gift card right after purchase.</p>
+<div class="gifts">
+<div class="gcard"><h3>30-minute lesson</h3><p>A first taste of Italian, or quick practice.</p><div class="gp">$25</div><a class="btn btn-red" href="https://buy.stripe.com/5kQ5kEb2B0NB94O0eY3wQ06">Give this gift</a></div>
+<div class="gcard"><h3>60-minute lesson</h3><p>The standard lesson: a real conversation and a personal plan.</p><div class="gp">$42</div><a class="btn btn-red" href="https://buy.stripe.com/5kQcN6b2Bcwjep8aTC3wQ07">Give this gift</a></div>
+<div class="gcard"><h3>5 hours of lessons</h3><p>A real start on Italian. Use the hours in any lesson length.</p><div class="gp">$200</div><a class="btn btn-red" href="https://buy.stripe.com/6oU6oI4Edcwjep8gdW3wQ08">Give this gift</a></div>
+<div class="gcard hi"><h3>Trip Prep <span class="tag">For travellers</span></h3><p>6 one-hour lessons before a trip to Italy, built around their itinerary, with a personal phrase sheet.</p><div class="gp">$230</div><a class="btn btn-red" href="https://buy.stripe.com/5kQ6oI8Ut2VJdl40eY3wQ09">Give this gift</a></div>
+<div class="gcard"><h3>10 hours of lessons</h3><p>The biggest gift, with message support between lessons.</p><div class="gp">$380</div><a class="btn btn-red" href="https://buy.stripe.com/3cIeVegmVcwjgxg8Lu3wQ0a">Give this gift</a></div>
+</div>
+<p class="gnote">How it works: choose a gift, type the name of the person it's for and an optional message, and pay securely with Stripe. You then get a printable gift card right away. They can start any time within 12 months, and a package's validity only begins at the first lesson. I'll also email you to confirm.</p>
 </div>
 </section>
 
