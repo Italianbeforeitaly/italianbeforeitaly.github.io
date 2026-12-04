@@ -116,7 +116,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
 .gtext{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:start}
 .gcover{width:100%;height:auto;border-radius:6px;box-shadow:0 14px 30px rgba(10,25,80,.25)}
-.gform{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.gform{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);padding:8px;min-height:420px}
 .gform iframe{display:block;width:100%;height:760px;border:0}
 @media(max-width:900px){.guide{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.gtext{grid-template-columns:96px minmax(0,1fr);gap:18px}.gform iframe{height:820px}}
@@ -172,6 +172,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 .btn{white-space:normal}
 }
 </style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2846687');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 
@@ -367,8 +376,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </div>
 </div>
 <div class="gform">
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScgQ48dhMUTvE4zglf2UJviZEr4qvGGdnXLgFXFpSA9kaIJEA/viewform?embedded=true" title="Sign up for the free guide" loading="lazy">Loading…</iframe>
-<p class="calnote">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLScgQ48dhMUTvE4zglf2UJviZEr4qvGGdnXLgFXFpSA9kaIJEA/viewform" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+<div class="ml-embedded" data-form="Cc0kcQ"></div>
 </div>
 </div>
 </section>
