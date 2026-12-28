@@ -214,7 +214,7 @@ $('calgo').onclick=()=>{const b=$('calgo');wanted=true;b.disabled=true;b.textCon
 $('gform').onsubmit=async e=>{e.preventDefault();if($('gh').value)return;const b=$('gform').querySelector('button'),d=new FormData(),D=$('gd');
  for(const [k,v] of [['fields[email]',$('ge').value.trim()],['ml-submit','1'],['anticsrf','true']])d.append(k,v);b.disabled=true;D.textContent='';
  const guide=t=>{const a=el('a','btn red',t);a.href='italian-phrases-first-trip.pdf';a.target='_blank';return a};
- try{const r=await fetch('https://assets.mailerlite.com/jsonp/2846687/forms/205941958140495678/subscribe',{method:'POST',body:d});if(!(await r.json()).success)throw 0;
+ try{const r=await fetch('https://assets.mailerlite.com/jsonp/2846687/forms/208098281963652638/subscribe',{method:'POST',body:d});if(!(await r.json()).success)throw 0;
   $('gform').hidden=true;D.append(el('h3','','Check your inbox'),el('p','','Open the email from me and confirm your address. You can also open the guide right now.'),guide('Open the guide'));D.focus();window.goatcounter?.count?.({path:'guide-email',title:'Guide by email',event:true})}
  catch{b.disabled=false;D.append(el('p','','That didn’t go through. Check your address and your connection, then try again. You can also open the guide now.'),guide('Open the guide'))}};
 }
